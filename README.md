@@ -10,20 +10,14 @@ No worker to run, nothing to store.
 
 <table>
   <tr>
-    <th valign="top"><a href="https://github.com/jmonitor/jmonitor">jmonitor/jmonitor</a><br>&nbsp;</th>
     <th valign="top"><a href="https://github.com/jmonitor/collector">jmonitor/collector</a><br>&nbsp;</th>
     <th valign="top"><a href="https://github.com/jmonitor/jmonitor-bundle">jmonitor/jmonitor-bundle</a><br>&nbsp;</th>
+    <th valign="top">jmonitor/easyadmin-bundle<br><img src="https://img.shields.io/badge/you_are_here-0969da?style=flat-square" alt="you are here"></th>
   </tr>
   <tr>
-    <td>Self-hostable backend — not needed with the cloud version</td>
     <td>The collectors — install them in the project to monitor</td>
     <td>Symfony-specific integration of the collectors</td>
-  </tr>
-  <tr>
-    <td colspan="3" align="center">
-      <b>jmonitor/easyadmin-bundle</b> <img src="https://img.shields.io/badge/you_are_here-0969da?style=flat-square" alt="you are here"><br>
-      Live monitoring pages inside EasyAdmin — no backend, no worker
-    </td>
+    <td>Live monitoring pages inside EasyAdmin — no backend, no worker</td>
   </tr>
   <tr>
     <td colspan="3" align="center">
@@ -149,7 +143,7 @@ The Cloudflare tab shows when `api_token` and `zone` are set, and needs an HTTP 
 
 This bundle shows the **present** only: nothing is collected while nobody looks at the page, and nothing is kept.
 
-[jmonitor.io](https://jmonitor.io), the cloud edition, collects your metrics continuously with a worker and keeps their **history**: the dashboards draw their charts, and **alerts** notify you by email when a threshold is crossed or a version reaches its end of life.
+[jmonitor.io](https://jmonitor.io) collects your metrics continuously with a worker and keeps their **history**: the dashboards draw their charts, and **alerts** notify you by email when a threshold is crossed or a version reaches its end of life.
 
 Both use the same collectors and run side by side: install [jmonitor/jmonitor-bundle](https://github.com/jmonitor/jmonitor-bundle), fill its API key and run its worker to send the same metrics to jmonitor.io.
 
@@ -177,5 +171,5 @@ Both use the same collectors and run side by side: install [jmonitor/jmonitor-bu
 ## Need help?
 - Anything about this bundle — installation, configuration, the pages in EasyAdmin: open an issue on this repo https://github.com/jmonitor/easyadmin-bundle/issues
 - Anything about a metric — a missing or wrong value, a collector that does not gather what you expect: open an issue on https://github.com/jmonitor/collector/issues
-- Anything about the help pages or jmonitor.io itself: open an issue on https://github.com/jmonitor/jmonitor/issues
+- Anything about the help pages or jmonitor.io itself: write to [contact@jmonitor.io](mailto:contact@jmonitor.io)
 - To report a vulnerability, see [SECURITY.md](SECURITY.md).
