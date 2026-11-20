@@ -29,7 +29,7 @@ Request flow: `Controller\MonitoringController` → `Detection\ComponentRegistry
 
 ## Commands
 
-Never prepend `cd [path]` before commands, and never use `git -C "[path]"` for git commands. The shell is already running at the project root.
+Run every command, git included, from the repository root.
 
 ```bash
 composer phpunit        # tests
