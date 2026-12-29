@@ -1,5 +1,10 @@
 # Jmonitor EasyAdmin Bundle
 
+> [!WARNING]
+> **This package is no longer developed.** Its pages are now part of [jmonitor/jmonitor-bundle](https://github.com/jmonitor/jmonitor-bundle) 3.0, which shows them inside EasyAdmin with its `jmonitor.easyadmin` option, next to what your application does: requests, SQL queries, exceptions and more.
+>
+> To move to it, follow its [upgrade guide](https://github.com/jmonitor/jmonitor-bundle/blob/3.x/UPGRADE-3.0.md#from-jmonitoreasyadmin-bundle-1x).
+
 This bundle adds **live monitoring pages** to your **[EasyAdmin](https://github.com/EasyCorp/EasyAdminBundle)** backend: system, PHP, FrankenPHP, Apache, Nginx, MySQL, PostgreSQL, Redis, Symfony and Cloudflare metrics, collected when you open the page and refreshed while it stays open.  
 No worker to run, nothing to store.
 
@@ -16,7 +21,7 @@ No worker to run, nothing to store.
   </tr>
   <tr>
     <td>The collectors — install them in the project to monitor</td>
-    <td>Symfony-specific integration of the collectors</td>
+    <td>The monitoring page of a Symfony application, inside EasyAdmin too</td>
     <td>Live monitoring pages inside EasyAdmin — no backend, no worker</td>
   </tr>
   <tr>
@@ -139,13 +144,13 @@ For Redis, `connections` maps an id to a DSN, `{ dsn: ... }` or `{ service: ... 
 
 The Cloudflare tab shows when `api_token` and `zone` are set, and needs an HTTP client: `composer require symfony/http-client nyholm/psr7`. The token is a read-only token of your Cloudflare account: [Cloudflare token](docs/cloudflare-token.md) gives a prompt that lets an AI coding agent create it through the Cloudflare MCP server, and a pre-filled form to create it by hand. Only *Zone › Zone › Read* is required, a card whose permission is missing says which one.
 
-## Compared to jmonitor.io
+## Compared to jmonitor/jmonitor-bundle
 
 This bundle shows the **present** only: nothing is collected while nobody looks at the page, and nothing is kept.
 
-[jmonitor.io](https://jmonitor.io) collects your metrics continuously with a worker and keeps their **history**: the dashboards draw their charts, and **alerts** notify you by email when a threshold is crossed or a version reaches its end of life.
+[jmonitor/jmonitor-bundle](https://github.com/jmonitor/jmonitor-bundle) 3.0 replaces it. It reads the same servers when you open the page, and also records what your application does (requests, SQL queries, commands, messages, cache, exceptions and users), kept for up to 7 days in the database of your application. No worker to run, no account to open.
 
-Both use the same collectors and run side by side: install [jmonitor/jmonitor-bundle](https://github.com/jmonitor/jmonitor-bundle), fill its API key and run its worker to send the same metrics to jmonitor.io.
+Two things to know before moving: the Cloudflare tab has no equivalent there, and its `jmonitor.easyadmin` option refuses to work while this package is installed.
 
 ## Good to know
 

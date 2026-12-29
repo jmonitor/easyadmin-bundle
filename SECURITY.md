@@ -22,7 +22,3 @@ we will coordinate disclosure with you and credit you in the advisory unless you
 This policy covers the monitoring pages of this bundle. Vulnerabilities in
 [jmonitor/collector](https://github.com/jmonitor/collector) are reported by email
 to [contact@jmonitor.io](mailto:contact@jmonitor.io).
-
-## Supported versions
-
-Only the latest release of the `1.x` branch receives security fixes.
